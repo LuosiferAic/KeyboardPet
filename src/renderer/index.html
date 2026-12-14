@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' data:"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KeyboardPet 菲菲</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="pet-canvas" width="320" height="280" aria-label="菲菲"></canvas>
+      <div id="drag-bar" title="拖动菲菲"></div>
+      <div id="hook-banner" hidden>输入监听未启动</div>
+    </div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
